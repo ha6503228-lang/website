@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreshCart - اختبار تسجيل الدخول</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+        }
+        
+        .container {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 40px;
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+            text-align: center;
+            max-width: 600px;
+            width: 90%;
+        }
+        
+        h1 {
+            color: #4CAF50;
+            margin-bottom: 20px;
+            font-size: 2.5em;
+        }
+        
+        .status {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+            border-right: 4px solid #4CAF50;
+        }
+        
+        .button {
+            background: #4CAF50;
+            color: white;
+            padding: 12px 24px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+            margin: 10px;
+            transition: background 0.3s;
+            text-decoration: none;
+            display: inline-block;
+        }
+        
+        .button:hover {
+            background: #45a049;
+        }
+        
+        .steps {
+            text-align: right;
+            margin: 20px 0;
+        }
+        
+        .step {
+            background: rgba(255, 255, 255, 0.1);
+            margin: 10px 0;
+            padding: 15px;
+            border-radius: 8px;
+            border-right: 4px solid #4CAF50;
+        }
+        
+        .code {
+            background: #2d3748;
+            color: #68d391;
+            padding: 10px;
+            border-radius: 5px;
+            font-family: 'Courier New', monospace;
+            margin: 10px 0;
+            direction: ltr;
+            text-align: left;
+        }
+        
+        .warning {
+            background: #f56565;
+            color: white;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        
+        .success {
+            background: #48bb78;
+            color: white;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🔐 FreshCart - اختبار تسجيل الدخول</h1>
+        
+        <div class="warning">
+            <strong>⚠️ المشكلة:</strong> "Incorrect email or password"
+        </div>
+        
+        <div class="steps">
+            <h3>🔧 الحلول المقترحة:</h3>
+            
+            <div class="step">
+                <h4>الحل الأول - تسجيل حساب جديد</h4>
+                <p>1. اذهب إلى صفحة التسجيل (Register)</p>
+                <p>2. استخدم هذه البيانات:</p>
+                <div class="code">
+                    الاسم: Ahmed Ali<br>
+                    البريد الإلكتروني: ahmed@test.com<br>
+                    كلمة المرور: 12345678<br>
+                    تأكيد كلمة المرور: 12345678<br>
+                    رقم الهاتف: 01012345678
+                </div>
+            </div>
+            
+            <div class="step">
+                <h4>الحل الثاني - بيانات تجريبية</h4>
+                <p>جرب هذه البيانات لتسجيل الدخول:</p>
+                <div class="code">
+                    البريد الإلكتروني: test@example.com<br>
+                    كلمة المرور: 12345678
+                </div>
+            </div>
+            
+            <div class="step">
+                <h4>الحل الثالث - مسح البيانات المحفوظة</h4>
+                <p>1. اضغط F12 لفتح Developer Tools</p>
+                <p>2. اذهب إلى Application > Local Storage</p>
+                <p>3. احذف جميع البيانات</p>
+                <p>4. جرب تسجيل الدخول مرة أخرى</p>
+            </div>
+        </div>
+        
+        <div class="success">
+            <h3>✅ نصائح مهمة:</h3>
+            <p>• تأكد من أن كلمة المرور 8 أحرف على الأقل</p>
+            <p>• تأكد من أن البريد الإلكتروني صحيح التنسيق</p>
+            <p>• تأكد من أن رقم الهاتف مصري (يبدأ بـ 01)</p>
+            <p>• إذا استمرت المشكلة، جرب تسجيل حساب جديد</p>
+        </div>
+        
+        <div class="status">
+            <h3>🌐 روابط مفيدة:</h3>
+            <a href="http://localhost:5173/register" class="button" target="_blank">صفحة التسجيل</a>
+            <a href="http://localhost:5173/login" class="button" target="_blank">صفحة تسجيل الدخول</a>
+            <a href="http://localhost:5173" class="button" target="_blank">الصفحة الرئيسية</a>
+        </div>
+    </div>
+    
+    <script>
+        // إضافة بعض التفاعل
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('FreshCart Login Test Page Loaded');
+            
+            // فحص إذا كان الموقع يعمل
+            fetch('http://localhost:5173')
+                .then(response => {
+                    if (response.ok) {
+                        document.querySelector('.status h3').innerHTML = '✅ الموقع يعمل! يمكنك تجربة الحلول أعلاه';
+                    }
+                })
+                .catch(error => {
+                    console.log('Website not running yet');
+                });
+        });
+    </script>
+</body>
+</html>

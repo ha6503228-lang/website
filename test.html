@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreshCart - Test</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-align: center;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 30px;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+        }
+        h1 {
+            color: #4CAF50;
+            margin-bottom: 20px;
+        }
+        .steps {
+            text-align: right;
+            margin: 20px 0;
+        }
+        .step {
+            background: rgba(255, 255, 255, 0.2);
+            margin: 10px 0;
+            padding: 15px;
+            border-radius: 8px;
+            border-right: 4px solid #4CAF50;
+        }
+        .code {
+            background: #2d3748;
+            color: #68d391;
+            padding: 10px;
+            border-radius: 5px;
+            font-family: 'Courier New', monospace;
+            margin: 10px 0;
+        }
+        .warning {
+            background: #f56565;
+            color: white;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🛒 FreshCart - حل مشكلة تشغيل المشروع</h1>
+        
+        <div class="warning">
+            <strong>⚠️ المشكلة:</strong> PowerShell لا يسمح بتشغيل السكريبتات (Execution Policy)
+        </div>
+
+        <h2>🔧 الحلول المقترحة:</h2>
+        
+        <div class="steps">
+            <div class="step">
+                <strong>الحل الأول - استخدام Command Prompt:</strong>
+                <div class="code">
+                    1. افتح Command Prompt (cmd) كـ Administrator<br>
+                    2. اذهب إلى مجلد المشروع:<br>
+                    cd "D:\Route\React\freshcart\freshcart"<br>
+                    3. شغل: npm install<br>
+                    4. شغل: npm run dev
+                </div>
+            </div>
+
+            <div class="step">
+                <strong>الحل الثاني - تغيير Execution Policy:</strong>
+                <div class="code">
+                    1. افتح PowerShell كـ Administrator<br>
+                    2. شغل: Set-ExecutionPolicy RemoteSigned<br>
+                    3. اكتب: Y ثم Enter<br>
+                    4. اذهب إلى مجلد المشروع وشغل: npm run dev
+                </div>
+            </div>
+
+            <div class="step">
+                <strong>الحل الثالث - استخدام VS Code Terminal:</strong>
+                <div class="code">
+                    1. افتح المشروع في VS Code<br>
+                    2. افتح Terminal من VS Code<br>
+                    3. شغل: npm install<br>
+                    4. شغل: npm run dev
+                </div>
+            </div>
+        </div>
+
+        <div class="warning">
+            <strong>💡 نصيحة:</strong> إذا استمرت المشكلة، تأكد من أن Node.js مثبت بشكل صحيح على جهازك
+        </div>
+
+        <h3>📱 بعد حل المشكلة:</h3>
+        <p>سيفتح الموقع على: <strong>http://localhost:5173</strong></p>
+    </div>
+</body>
+</html>
+

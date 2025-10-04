@@ -1,0 +1,22 @@
+========================================
+    FreshCart - حل مشكلة المسار
+========================================
+
+المشكلة:
+أنت في المجلد الخطأ: D:\Route\React\freshcart
+المشروع موجود في: D:\Route\React\freshcart\freshcart
+
+الحل السريع:
+1. اكتب هذا الأمر في Command Prompt:
+   cd D:\Route\React\freshcart\freshcart
+
+2. ثم اكتب:
+   npm run dev
+
+أو استخدم الملف الجاهز:
+- اضغط مرتين على: go-to-correct-folder.bat
+
+النتيجة:
+سيفتح الموقع على: http://localhost:5173
+
+========================================

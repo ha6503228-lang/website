@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreshCart - اختبار بسيط</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+        }
+        
+        .container {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 40px;
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+            text-align: center;
+            max-width: 600px;
+            width: 90%;
+        }
+        
+        h1 {
+            color: #4CAF50;
+            margin-bottom: 20px;
+            font-size: 2.5em;
+        }
+        
+        .status {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+            border-right: 4px solid #4CAF50;
+        }
+        
+        .solution {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 15px;
+            border-radius: 8px;
+            margin: 10px 0;
+            text-align: right;
+        }
+        
+        .code {
+            background: #2d3748;
+            color: #68d391;
+            padding: 10px;
+            border-radius: 5px;
+            font-family: 'Courier New', monospace;
+            margin: 10px 0;
+            direction: ltr;
+            text-align: left;
+        }
+        
+        .warning {
+            background: #f56565;
+            color: white;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        
+        .success {
+            background: #48bb78;
+            color: white;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        
+        .button {
+            background: #4CAF50;
+            color: white;
+            padding: 12px 24px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+            margin: 10px;
+            transition: background 0.3s;
+        }
+        
+        .button:hover {
+            background: #45a049;
+        }
+        
+        .steps {
+            text-align: right;
+            margin: 20px 0;
+        }
+        
+        .step {
+            background: rgba(255, 255, 255, 0.1);
+            margin: 10px 0;
+            padding: 15px;
+            border-radius: 8px;
+            border-right: 4px solid #4CAF50;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🛒 FreshCart</h1>
+        
+        <div class="status">
+            <h2>🔍 تشخيص المشكلة</h2>
+            <p>المشكلة: PowerShell لا يسمح بتشغيل السكريبتات (Execution Policy)</p>
+            <p>السبب: إعدادات الأمان في Windows تمنع تشغيل npm</p>
+        </div>
+        
+        <div class="warning">
+            <strong>⚠️ تحذير:</strong> تحتاج إلى حل هذه المشكلة لتشغيل المشروع
+        </div>
+        
+        <div class="steps">
+            <h3>🔧 الحلول المقترحة:</h3>
+            
+            <div class="step">
+                <h4>الحل الأول - Command Prompt (الأسهل)</h4>
+                <div class="code">
+                    1. اضغط Win + R واكتب: cmd<br>
+                    2. اضغط Ctrl + Shift + Enter (كـ Administrator)<br>
+                    3. اكتب: cd "D:\Route\React\freshcart\freshcart"<br>
+                    4. اكتب: npm install<br>
+                    5. اكتب: npm run dev
+                </div>
+            </div>
+            
+            <div class="step">
+                <h4>الحل الثاني - تغيير PowerShell Policy</h4>
+                <div class="code">
+                    1. اضغط Win + X واختر "Windows PowerShell (Admin)"<br>
+                    2. اكتب: Set-ExecutionPolicy RemoteSigned<br>
+                    3. اكتب: Y واضغط Enter<br>
+                    4. اذهب لمجلد المشروع وشغل: npm run dev
+                </div>
+            </div>
+            
+            <div class="step">
+                <h4>الحل الثالث - VS Code Terminal</h4>
+                <div class="code">
+                    1. افتح المشروع في VS Code<br>
+                    2. اضغط Ctrl + ` لفتح Terminal<br>
+                    3. شغل: npm install<br>
+                    4. شغل: npm run dev
+                </div>
+            </div>
+        </div>
+        
+        <div class="success">
+            <strong>✅ بعد حل المشكلة:</strong> سيفتح الموقع على http://localhost:5173
+        </div>
+        
+        <div class="solution">
+            <h4>📁 الملفات المساعدة:</h4>
+            <p>• test.html - صفحة اختبار مع التعليمات</p>
+            <p>• run-project.bat - ملف batch لتشغيل المشروع</p>
+            <p>• start-project.ps1 - ملف PowerShell</p>
+            <p>• HOW_TO_RUN.md - دليل مفصل</p>
+        </div>
+        
+        <button class="button" onclick="window.open('test.html', '_blank')">فتح صفحة الاختبار</button>
+        <button class="button" onclick="window.open('HOW_TO_RUN.md', '_blank')">فتح الدليل</button>
+    </div>
+    
+    <script>
+        // إضافة بعض التفاعل
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('FreshCart Test Page Loaded');
+            
+            // إضافة تأثيرات بصرية
+            const buttons = document.querySelectorAll('.button');
+            buttons.forEach(button => {
+                button.addEventListener('mouseenter', function() {
+                    this.style.transform = 'scale(1.05)';
+                });
+                button.addEventListener('mouseleave', function() {
+                    this.style.transform = 'scale(1)';
+                });
+            });
+        });
+    </script>
+</body>
+</html>
+

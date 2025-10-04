@@ -1,0 +1,32 @@
+========================================
+    FreshCart - الحل النهائي
+========================================
+
+المشاكل:
+1. PowerShell لا يسمح بتشغيل npm (Execution Policy)
+2. أنت في المجلد الخطأ (D:\Route\React\freshcart بدلاً من D:\Route\React\freshcart\freshcart)
+
+الحلول:
+
+الحل الأول - الأسهل:
+اضغط مرتين على: SOLVE-EVERYTHING.bat
+هذا الملف سيقوم بكل شيء تلقائياً
+
+الحل الثاني - استخدام Command Prompt:
+اضغط مرتين على: USE-CMD.bat
+سيفتح Command Prompt في المجلد الصحيح
+
+الحل الثالث - PowerShell:
+اضغط كليك يمين على: fix-powershell.ps1
+اختر "Run with PowerShell"
+
+الحل الرابع - يدوي:
+1. افتح Command Prompt (ليس PowerShell)
+2. اكتب: cd D:\Route\React\freshcart\freshcart
+3. اكتب: npm install
+4. اكتب: npm run dev
+
+النتيجة:
+سيفتح الموقع على: http://localhost:5173
+
+========================================

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreshCart - اختبار الموقع</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+        }
+        
+        .container {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 40px;
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+            text-align: center;
+            max-width: 600px;
+            width: 90%;
+        }
+        
+        h1 {
+            color: #4CAF50;
+            margin-bottom: 20px;
+            font-size: 2.5em;
+        }
+        
+        .status {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+            border-right: 4px solid #4CAF50;
+        }
+        
+        .button {
+            background: #4CAF50;
+            color: white;
+            padding: 12px 24px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+            margin: 10px;
+            transition: background 0.3s;
+            text-decoration: none;
+            display: inline-block;
+        }
+        
+        .button:hover {
+            background: #45a049;
+        }
+        
+        .steps {
+            text-align: right;
+            margin: 20px 0;
+        }
+        
+        .step {
+            background: rgba(255, 255, 255, 0.1);
+            margin: 10px 0;
+            padding: 15px;
+            border-radius: 8px;
+            border-right: 4px solid #4CAF50;
+        }
+        
+        .code {
+            background: #2d3748;
+            color: #68d391;
+            padding: 10px;
+            border-radius: 5px;
+            font-family: 'Courier New', monospace;
+            margin: 10px 0;
+            direction: ltr;
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🛒 FreshCart - اختبار الموقع</h1>
+        
+        <div class="status">
+            <h2>🔍 تشخيص المشكلة</h2>
+            <p>الموقع لا يعمل - دعني أساعدك في حلها</p>
+        </div>
+        
+        <div class="steps">
+            <h3>🔧 الحلول المقترحة:</h3>
+            
+            <div class="step">
+                <h4>الحل الأول - استخدام الملف الجاهز (الأسهل)</h4>
+                <p>اضغط مرتين على: <strong>FIX-ALL.bat</strong></p>
+                <p>هذا الملف سيقوم بكل شيء تلقائياً</p>
+            </div>
+            
+            <div class="step">
+                <h4>الحل الثاني - Command Prompt</h4>
+                <div class="code">
+                    1. افتح Command Prompt<br>
+                    2. اكتب: cd D:\Route\React\freshcart\freshcart<br>
+                    3. اكتب: npm install<br>
+                    4. اكتب: npm run dev
+                </div>
+            </div>
+            
+            <div class="step">
+                <h4>الحل الثالث - PowerShell</h4>
+                <div class="code">
+                    1. اضغط كليك يمين على start-website.ps1<br>
+                    2. اختر "Run with PowerShell"<br>
+                    3. اتبع التعليمات
+                </div>
+            </div>
+        </div>
+        
+        <div class="status">
+            <h3>📁 الملفات المساعدة:</h3>
+            <p>• FIX-ALL.bat - حل شامل لجميع المشاكل</p>
+            <p>• start-website.ps1 - ملف PowerShell</p>
+            <p>• go-to-correct-folder.bat - للانتقال للمجلد الصحيح</p>
+        </div>
+        
+        <a href="http://localhost:5173" class="button" target="_blank">فتح الموقع (إذا كان يعمل)</a>
+        <button class="button" onclick="location.reload()">تحديث الصفحة</button>
+    </div>
+    
+    <script>
+        // إضافة بعض التفاعل
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('FreshCart Test Page Loaded');
+            
+            // فحص إذا كان الموقع يعمل
+            fetch('http://localhost:5173')
+                .then(response => {
+                    if (response.ok) {
+                        document.querySelector('.status h2').innerHTML = '✅ الموقع يعمل!';
+                        document.querySelector('.status p').innerHTML = 'يمكنك فتح الموقع الآن';
+                    }
+                })
+                .catch(error => {
+                    console.log('Website not running yet');
+                });
+        });
+    </script>
+</body>
+</html>
